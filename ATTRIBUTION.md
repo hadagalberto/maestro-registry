@@ -45,13 +45,13 @@
 | dwarvesf-guardrails-lite-destructive-delete | lite Destructive delete | hook | dwarvesf | MIT | dwarvesf-guardrails | 378f651 | https://github.com/dwarvesf/claude-guardrails/blob/378f651ba4a8c9cb267b1322c3c8de75b911fde2/lite/settings.json |
 | dwarvesf-guardrails-lite-direct-push-to-protected-branch | lite Direct push to protected branch | hook | dwarvesf | MIT | dwarvesf-guardrails | 378f651 | https://github.com/dwarvesf/claude-guardrails/blob/378f651ba4a8c9cb267b1322c3c8de75b911fde2/lite/settings.json |
 | dwarvesf-guardrails-lite-pipe-to-shell-detected | lite Pipe-to-shell detected | hook | dwarvesf | MIT | dwarvesf-guardrails | 378f651 | https://github.com/dwarvesf/claude-guardrails/blob/378f651ba4a8c9cb267b1322c3c8de75b911fde2/lite/settings.json |
-| mcp-registry-1alexander-ai-visibility-tracker | 1Alexander AI Visibility Tracker | mcp | 1alexander-ai | MIT | mcp-registry | live | https://1alexander.ai/ai-visibility-tracker/mcp |
 | mcp-registry-a2ui-atomic-catalog | A2UI Atomic Catalog | mcp | a2uicatalog | MIT | mcp-registry | live | https://a2uicatalog.ai/ |
-| mcp-registry-a2ui-atomic-catalog-docs | A2UI Atomic Catalog docs | mcp | a2uicatalog | MIT | mcp-registry | live | https://a2uicatalog.ai/docs/ |
 | mcp-registry-agency-goji-goji | agency.goji/goji | mcp | goji-agency | MIT | mcp-registry | live | https://goji.agency |
 | mcp-registry-apex-ai-academy | Apex AI Academy | mcp | ApexAI-Academy | MIT | mcp-registry | live | https://apexai.academy/developers/ |
 | mcp-registry-apogee-bulk-ad-launcher-for-meta-tiktok-snapchat | Apogee: Bulk Ad Launcher for Meta, TikTok & Snapchat | mcp | ApogeeGIT | MIT | mcp-registry | live | https://www.apogee.ad/developers/mcp/ |
 | mcp-registry-getlead | Getlead | mcp | Adgrowofficial | MIT | mcp-registry | live | https://getle.ad/mcp |
+| mcp-registry-marcus | Marcus | mcp | MarketINC | MIT | mcp-registry | live | https://marcus.marketinc.agency/en/mcp |
+| mcp-registry-watchfire-by-1alexander | Watchfire by 1Alexander | mcp | 1alexander-ai | MIT | mcp-registry | live | https://1alexander.ai/watchfire/mcp |
 | anthropics-skills-academy-guide | academy-guide | skill | anthropics | Apache-2.0 | anthropics-skills | c82f95b | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/academy-guide |
 | anthropics-skills-algorithmic-art | algorithmic-art | skill | anthropics | Apache-2.0 | anthropics-skills | c82f95b | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art |
 | anthropics-skills-brand-guidelines | brand-guidelines | skill | anthropics | Apache-2.0 | anthropics-skills | c82f95b | https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines |
