@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T20:56:51.011Z",
+  "updatedAt": "2026-12-12T19:41:40.669Z",
   "items": [
     {
       "id": "0xfurai-subagents-actix-expert",
@@ -1862,7 +1862,7 @@
       "id": "obra-superpowers-brainstorming",
       "name": "brainstorming",
       "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -1877,7 +1877,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207"
+        "SKILL.md": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3"
       },
       "type": "skill",
       "license": "MIT",
@@ -1885,16 +1885,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-diagnosing-superpowers",
       "name": "diagnosing-superpowers",
       "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -1909,7 +1909,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886"
+        "SKILL.md": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601"
       },
       "type": "skill",
       "license": "MIT",
@@ -1917,16 +1917,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-dispatching-parallel-agents",
       "name": "dispatching-parallel-agents",
       "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -1949,16 +1949,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-executing-plans",
       "name": "executing-plans",
       "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -1973,7 +1973,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5"
+        "SKILL.md": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e"
       },
       "type": "skill",
       "license": "MIT",
@@ -1981,16 +1981,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-finishing-a-development-branch",
       "name": "finishing-a-development-branch",
       "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2005,7 +2005,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65"
+        "SKILL.md": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9"
       },
       "type": "skill",
       "license": "MIT",
@@ -2013,16 +2013,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-receiving-code-review",
       "name": "receiving-code-review",
       "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2045,16 +2045,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/receiving-code-review",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-requesting-code-review",
       "name": "requesting-code-review",
       "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2069,7 +2069,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc"
+        "SKILL.md": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331"
       },
       "type": "skill",
       "license": "MIT",
@@ -2077,16 +2077,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-subagent-driven-development",
       "name": "subagent-driven-development",
       "description": "Use when executing implementation plans with independent tasks in the current session",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2101,7 +2101,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d"
+        "SKILL.md": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c"
       },
       "type": "skill",
       "license": "MIT",
@@ -2109,16 +2109,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-systematic-debugging",
       "name": "systematic-debugging",
       "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2133,7 +2133,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202"
+        "SKILL.md": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8"
       },
       "type": "skill",
       "license": "MIT",
@@ -2141,16 +2141,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-test-driven-development",
       "name": "test-driven-development",
       "description": "Use when implementing any feature or bugfix, before writing implementation code",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2173,16 +2173,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-using-git-worktrees",
       "name": "using-git-worktrees",
       "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2197,7 +2197,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd"
+        "SKILL.md": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0"
       },
       "type": "skill",
       "license": "MIT",
@@ -2205,16 +2205,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-using-superpowers",
       "name": "using-superpowers",
       "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2237,16 +2237,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-verification-before-completion",
       "name": "verification-before-completion",
       "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2269,16 +2269,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-writing-plans",
       "name": "writing-plans",
       "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2293,7 +2293,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a"
+        "SKILL.md": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b"
       },
       "type": "skill",
       "license": "MIT",
@@ -2301,16 +2301,16 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     },
     {
       "id": "obra-superpowers-writing-skills",
       "name": "writing-skills",
       "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
-      "version": "22f0b46",
+      "version": "522986d",
       "tags": [
         "community",
         "workflow"
@@ -2325,7 +2325,7 @@
         "SKILL.md"
       ],
       "sha256": {
-        "SKILL.md": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe"
+        "SKILL.md": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233"
       },
       "type": "skill",
       "license": "MIT",
@@ -2333,9 +2333,9 @@
       "source": {
         "registry": "obra-superpowers",
         "repo": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills",
+        "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills",
         "ref": "main",
-        "sha": "22f0b46"
+        "sha": "522986d"
       }
     }
   ]
