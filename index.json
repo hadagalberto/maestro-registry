@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:56:42.076Z",
+  "updatedAt": "2026-12-16T00:24:47.757Z",
   "items": [
     {
       "id": "0xfurai-subagents-actix-expert",
@@ -1163,37 +1163,6 @@
         "url": "https://github.com/dwarvesf/claude-guardrails/blob/d7f43629846bee5490d8f89267087e6d11933129/lite/settings.json",
         "ref": "main",
         "sha": "d7f4362"
-      }
-    },
-    {
-      "id": "mcp-registry-a2ui-atomic-catalog",
-      "name": "A2UI Atomic Catalog",
-      "description": "500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.",
-      "version": "1.0.0",
-      "tags": [
-        "mcp",
-        "community"
-      ],
-      "clis": [
-        "claude",
-        "gemini"
-      ],
-      "dir": "mcps/mcp-registry-a2ui-atomic-catalog",
-      "files": [
-        "mcp.json"
-      ],
-      "sha256": {
-        "mcp.json": "101a1b37981560e6464594133bb70d6fb9819eea1ccfa993eb2bb541d565ed27"
-      },
-      "type": "mcp",
-      "license": "MIT",
-      "author": "a2uicatalog",
-      "source": {
-        "registry": "mcp-registry",
-        "repo": "modelcontextprotocol/registry",
-        "url": "https://a2uicatalog.ai/",
-        "ref": "main",
-        "sha": "live"
       }
     },
     {

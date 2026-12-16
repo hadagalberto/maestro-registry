@@ -45,7 +45,6 @@
 | dwarvesf-guardrails-lite-destructive-delete | lite Destructive delete | hook | dwarvesf | MIT | dwarvesf-guardrails | d7f4362 | https://github.com/dwarvesf/claude-guardrails/blob/d7f43629846bee5490d8f89267087e6d11933129/lite/settings.json |
 | dwarvesf-guardrails-lite-direct-push-to-protected-branch | lite Direct push to protected branch | hook | dwarvesf | MIT | dwarvesf-guardrails | d7f4362 | https://github.com/dwarvesf/claude-guardrails/blob/d7f43629846bee5490d8f89267087e6d11933129/lite/settings.json |
 | dwarvesf-guardrails-lite-pipe-to-shell-detected | lite Pipe-to-shell detected | hook | dwarvesf | MIT | dwarvesf-guardrails | d7f4362 | https://github.com/dwarvesf/claude-guardrails/blob/d7f43629846bee5490d8f89267087e6d11933129/lite/settings.json |
-| mcp-registry-a2ui-atomic-catalog | A2UI Atomic Catalog | mcp | a2uicatalog | MIT | mcp-registry | live | https://a2uicatalog.ai/ |
 | mcp-registry-agency-goji-goji | agency.goji/goji | mcp | goji-agency | MIT | mcp-registry | live | https://goji.agency |
 | mcp-registry-apex-ai-academy | Apex AI Academy | mcp | ApexAI-Academy | MIT | mcp-registry | live | https://apexai.academy/developers/ |
 | mcp-registry-apogee-the-agentic-ad-system-for-meta-tiktok-snapchat | Apogee: The Agentic Ad System for Meta, TikTok & Snapchat | mcp | ApogeeGIT | MIT | mcp-registry | live | https://www.apogee.ad/developers/mcp/ |

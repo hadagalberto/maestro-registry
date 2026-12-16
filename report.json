@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:56:42.076Z",
+  "updatedAt": "2026-12-16T00:24:47.757Z",
   "counts": {
     "anthropics-skills": 14,
     "obra-superpowers": 15,
@@ -7,9 +7,9 @@
     "0xfurai-subagents": 15,
     "karanb192-hooks": 0,
     "dwarvesf-guardrails": 8,
-    "mcp-registry": 7
+    "mcp-registry": 6
   },
-  "totalItems": 74,
+  "totalItems": 73,
   "needsReview": [
     {
       "source": "anthropics-skills",
@@ -127,5 +127,11 @@
       "reason": "licença não permissiva/ausente (origem: none, valor: nenhum)"
     }
   ],
-  "duplicates": []
+  "duplicates": [
+    {
+      "source": "mcp-registry",
+      "name": "Watchfire by 1Alexander",
+      "keptId": "mcp-registry-watchfire-by-1alexander"
+    }
+  ]
 }
